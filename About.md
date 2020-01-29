@@ -1,6 +1,4 @@
-<h2>About the Solution...</h2>
-
-<h6>the tablet...</h6>
+<h6>The tablet...</h6>
 I got a 7-inch tablet, which was practically new and it had an acceptable size, so it could fit about a maximum of four photographs (big size).
 
 <h6>WhatsApp on a tablet without SIM card?</h6>
